@@ -1,0 +1,104 @@
+filepath,true_label,predicted_label,correct
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (2).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (3).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (4).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (5).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (6).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (7).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (8).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия (9).jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11 — копия.jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\0\photo_2026-03-18_12-47-11.jpg,0,1,False
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (2).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (3).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (4).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (5).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (6).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (7).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (8).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия (9).jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01 — копия.jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\1\photo_2026-03-18_12-42-01.jpg,1,1,True
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (10).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (2).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (3).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (4).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (5).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (6).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (7).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (8).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия (9).jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57 — копия.jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\2\photo_2026-03-18_12-47-57.jpg,2,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (2).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (3).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (4).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (5).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (6).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (7).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (8).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия (9).jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01 — копия.jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\3\photo_2026-03-18_12-42-01.jpg,3,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (10) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (11) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (2) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (2).jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (3) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (4) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (5) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (6) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (7) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (8) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\4\photo_2026-03-18_12-42-01 (9) — копия.jpg,4,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (2).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (3).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (4).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (5).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (6).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (7).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (8).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия (9).jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01 — копия.jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\5\photo_2026-03-18_12-42-01.jpg,5,1,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (2).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (3).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (4).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (5).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (6).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (7).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (8).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия (9).jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48 — копия.jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\6\photo_2026-03-18_12-48-48.jpg,6,5,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (10).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (2).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (3).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (4).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (5).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (6).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (7).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (8).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия (9).jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00 — копия.jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\7\photo_2026-03-18_12-49-00.jpg,7,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (2).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (3).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (4).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (5).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (6).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (7).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (8).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия (9).jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10 — копия.jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\8\photo_2026-03-18_12-49-10.jpg,8,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (2).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (3).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (4).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (5).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (6).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (7).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (8).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия (9).jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22 — копия.jpg,9,1,False
+C:\Users\bekza\Downloads\project\my_digits\9\photo_2026-03-18_12-49-22.jpg,9,1,False
